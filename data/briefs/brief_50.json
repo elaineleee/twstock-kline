@@ -1,14 +1,14 @@
 {
   "universe_size": 50,
-  "generated_date": "2026-11-28",
-  "generated_date_pretty": "Saturday · 28 November 2026",
-  "today": "2026-11-28",
-  "today_pretty": "Saturday · 28 November 2026",
+  "generated_date": "2026-11-30",
+  "generated_date_pretty": "Monday · 30 November 2026",
+  "today": "2026-11-30",
+  "today_pretty": "Monday · 30 November 2026",
   "signal_date": "2026-11-27",
   "signal_date_pretty": "Friday · 27 November 2026",
   "weekly_signal_date": "2026-11-27",
   "weekly_signal_date_pretty": "週始 27 November 2026",
-  "run_time": "15:44",
+  "run_time": "19:35",
   "freshness": {
     "ok": 300,
     "fail": 0,
@@ -130,6 +130,36 @@
       "charts": {
         "daily": "charts/2313_TW_daily_20261127.html",
         "weekly": "charts/2313_TW_weekly_20261127.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-11-27",
+        "weekly": "2026-11-27"
+      }
+    },
+    {
+      "code": "0050.TW",
+      "raw_code": "0050",
+      "market": "TWSE",
+      "kind": "daily",
+      "name": "元大台灣50",
+      "date": "2026-11-27",
+      "close": 96.9,
+      "pattern": "向上窗口",
+      "direction": "買入",
+      "rsi": 49.09,
+      "ma_dist": {
+        "ma10": 5.57,
+        "ma20": 1.56,
+        "ma50": -7.19,
+        "ma200_d": 0.06,
+        "ma200_w": null
+      },
+      "chart": "charts/0050_TW_daily_20261127.html",
+      "chart_daily": "charts/0050_TW_daily_20261127.html",
+      "chart_weekly": "charts/0050_TW_weekly_20261127.html",
+      "charts": {
+        "daily": "charts/0050_TW_daily_20261127.html",
+        "weekly": "charts/0050_TW_weekly_20261127.html"
       },
       "chart_focus_dates": {
         "daily": "2026-11-27",
