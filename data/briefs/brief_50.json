@@ -1,14 +1,14 @@
 {
   "universe_size": 50,
-  "generated_date": "2026-12-09",
-  "generated_date_pretty": "Wednesday · 09 December 2026",
-  "today": "2026-12-09",
-  "today_pretty": "Wednesday · 09 December 2026",
-  "signal_date": "2026-12-08",
-  "signal_date_pretty": "Tuesday · 08 December 2026",
+  "generated_date": "2026-12-10",
+  "generated_date_pretty": "Thursday · 10 December 2026",
+  "today": "2026-12-10",
+  "today_pretty": "Thursday · 10 December 2026",
+  "signal_date": "2026-12-10",
+  "signal_date_pretty": "Thursday · 10 December 2026",
   "weekly_signal_date": "2026-12-04",
   "weekly_signal_date_pretty": "週始 04 December 2026",
-  "run_time": "21:28",
+  "run_time": "23:15",
   "freshness": {
     "ok": 300,
     "fail": 0,
@@ -17,152 +17,212 @@
   },
   "daily": [
     {
-      "code": "1303.TW",
-      "raw_code": "1303",
+      "code": "2882.TW",
+      "raw_code": "2882",
       "market": "TWSE",
       "kind": "daily",
-      "name": "南亞",
-      "date": "2026-12-08",
-      "close": 233.5,
+      "name": "國泰金",
+      "date": "2026-12-10",
+      "close": 95.6,
+      "pattern": "向上窗口",
+      "direction": "買入",
+      "rsi": 39.37,
+      "ma_dist": {
+        "ma10": -3.24,
+        "ma20": -6.2,
+        "ma50": -11.81,
+        "ma200_d": 0.69,
+        "ma200_w": null
+      },
+      "chart": "charts/2882_TW_daily_20261210.html",
+      "chart_daily": "charts/2882_TW_daily_20261210.html",
+      "chart_weekly": "charts/2882_TW_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/2882_TW_daily_20261210.html",
+        "weekly": "charts/2882_TW_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
+    {
+      "code": "0050.TW",
+      "raw_code": "0050",
+      "market": "TWSE",
+      "kind": "daily",
+      "name": "元大台灣50",
+      "date": "2026-12-10",
+      "close": 90.45,
       "pattern": "倒錘子線",
       "direction": "買入",
-      "rsi": 43.93,
+      "rsi": 40.97,
       "ma_dist": {
-        "ma10": -6.58,
-        "ma20": -8.58,
-        "ma50": -15.36,
-        "ma200_d": 35.82,
+        "ma10": -4.42,
+        "ma20": -3.88,
+        "ma50": -11.53,
+        "ma200_d": -7.34,
         "ma200_w": null
       },
-      "chart": "charts/1303_TW_daily_20261208.html",
-      "chart_daily": "charts/1303_TW_daily_20261208.html",
-      "chart_weekly": "charts/1303_TW_weekly_20261204.html",
+      "chart": "charts/0050_TW_daily_20261210.html",
+      "chart_daily": "charts/0050_TW_daily_20261210.html",
+      "chart_weekly": "charts/0050_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/1303_TW_daily_20261208.html",
-        "weekly": "charts/1303_TW_weekly_20261204.html"
+        "daily": "charts/0050_TW_daily_20261210.html",
+        "weekly": "charts/0050_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
     {
-      "code": "6274.TWO",
-      "raw_code": "6274",
+      "code": "3653.TW",
+      "raw_code": "3653",
+      "market": "TWSE",
+      "kind": "daily",
+      "name": "健策",
+      "date": "2026-12-10",
+      "close": 5100.0,
+      "pattern": "向上窗口",
+      "direction": "買入",
+      "rsi": 50.26,
+      "ma_dist": {
+        "ma10": 1.43,
+        "ma20": 8.91,
+        "ma50": -11.16,
+        "ma200_d": 11.55,
+        "ma200_w": null
+      },
+      "chart": "charts/3653_TW_daily_20261210.html",
+      "chart_daily": "charts/3653_TW_daily_20261210.html",
+      "chart_weekly": "charts/3653_TW_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/3653_TW_daily_20261210.html",
+        "weekly": "charts/3653_TW_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
+    {
+      "code": "1802.TW",
+      "raw_code": "1802",
+      "market": "TWSE",
+      "kind": "daily",
+      "name": "台玻",
+      "date": "2026-12-10",
+      "close": 64.6,
+      "pattern": "向上窗口",
+      "direction": "買入",
+      "rsi": 50.98,
+      "ma_dist": {
+        "ma10": 2.7,
+        "ma20": 1.09,
+        "ma50": 0.17,
+        "ma200_d": 3.64,
+        "ma200_w": null
+      },
+      "chart": "charts/1802_TW_daily_20261210.html",
+      "chart_daily": "charts/1802_TW_daily_20261210.html",
+      "chart_weekly": "charts/1802_TW_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/1802_TW_daily_20261210.html",
+        "weekly": "charts/1802_TW_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
+    {
+      "code": "5274.TWO",
+      "raw_code": "5274",
       "market": "TPEx",
       "kind": "daily",
-      "name": "台燿",
-      "date": "2026-12-08",
-      "close": 693.0,
-      "pattern": "向下窗口",
-      "direction": "賣出",
-      "rsi": 35.59,
+      "name": "信驊",
+      "date": "2026-12-10",
+      "close": 11915.0,
+      "pattern": "向上窗口",
+      "direction": "買入",
+      "rsi": 52.02,
       "ma_dist": {
-        "ma10": -11.46,
-        "ma20": -13.4,
-        "ma50": -41.39,
-        "ma200_d": -42.27,
+        "ma10": 6.67,
+        "ma20": 15.52,
+        "ma50": -13.01,
+        "ma200_d": -16.76,
         "ma200_w": null
       },
-      "chart": "charts/6274_TWO_daily_20261208.html",
-      "chart_daily": "charts/6274_TWO_daily_20261208.html",
-      "chart_weekly": "charts/6274_TWO_weekly_20261204.html",
+      "chart": "charts/5274_TWO_daily_20261210.html",
+      "chart_daily": "charts/5274_TWO_daily_20261210.html",
+      "chart_weekly": "charts/5274_TWO_weekly_20261204.html",
       "charts": {
-        "daily": "charts/6274_TWO_daily_20261208.html",
-        "weekly": "charts/6274_TWO_weekly_20261204.html"
+        "daily": "charts/5274_TWO_daily_20261210.html",
+        "weekly": "charts/5274_TWO_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
     {
-      "code": "3189.TW",
-      "raw_code": "3189",
+      "code": "2345.TW",
+      "raw_code": "2345",
       "market": "TWSE",
       "kind": "daily",
-      "name": "景碩",
-      "date": "2026-12-08",
-      "close": 500.0,
-      "pattern": "向下窗口",
-      "direction": "賣出",
-      "rsi": 36.39,
+      "name": "智邦",
+      "date": "2026-12-10",
+      "close": 1685.0,
+      "pattern": "向上窗口",
+      "direction": "買入",
+      "rsi": 55.03,
       "ma_dist": {
-        "ma10": -9.68,
-        "ma20": -11.57,
-        "ma50": -37.34,
-        "ma200_d": -24.28,
+        "ma10": 5.42,
+        "ma20": 11.84,
+        "ma50": 0.64,
+        "ma200_d": -15.45,
         "ma200_w": null
       },
-      "chart": "charts/3189_TW_daily_20261208.html",
-      "chart_daily": "charts/3189_TW_daily_20261208.html",
-      "chart_weekly": "charts/3189_TW_weekly_20261204.html",
+      "chart": "charts/2345_TW_daily_20261210.html",
+      "chart_daily": "charts/2345_TW_daily_20261210.html",
+      "chart_weekly": "charts/2345_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/3189_TW_daily_20261208.html",
-        "weekly": "charts/3189_TW_weekly_20261204.html"
+        "daily": "charts/2345_TW_daily_20261210.html",
+        "weekly": "charts/2345_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
     {
-      "code": "2449.TW",
-      "raw_code": "2449",
+      "code": "2330.TW",
+      "raw_code": "2330",
       "market": "TWSE",
       "kind": "daily",
-      "name": "京元電子",
-      "date": "2026-12-08",
-      "close": 176.5,
-      "pattern": "向下窗口",
+      "name": "台積電",
+      "date": "2026-12-10",
+      "close": 2110.0,
+      "pattern": "看跌吞沒",
       "direction": "賣出",
-      "rsi": 39.77,
+      "rsi": 40.37,
       "ma_dist": {
-        "ma10": -7.18,
-        "ma20": -6.74,
-        "ma50": -26.17,
-        "ma200_d": -34.04,
+        "ma10": -4.63,
+        "ma20": -3.41,
+        "ma50": -9.05,
+        "ma200_d": -6.57,
         "ma200_w": null
       },
-      "chart": "charts/2449_TW_daily_20261208.html",
-      "chart_daily": "charts/2449_TW_daily_20261208.html",
-      "chart_weekly": "charts/2449_TW_weekly_20261204.html",
+      "chart": "charts/2330_TW_daily_20261210.html",
+      "chart_daily": "charts/2330_TW_daily_20261210.html",
+      "chart_weekly": "charts/2330_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/2449_TW_daily_20261208.html",
-        "weekly": "charts/2449_TW_weekly_20261204.html"
+        "daily": "charts/2330_TW_daily_20261210.html",
+        "weekly": "charts/2330_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
-        "weekly": "2026-12-04"
-      }
-    },
-    {
-      "code": "3026.TW",
-      "raw_code": "3026",
-      "market": "TWSE",
-      "kind": "daily",
-      "name": "禾伸堂",
-      "date": "2026-12-08",
-      "close": 394.0,
-      "pattern": "向下窗口",
-      "direction": "賣出",
-      "rsi": 40.75,
-      "ma_dist": {
-        "ma10": -1.98,
-        "ma20": -4.48,
-        "ma50": -35.15,
-        "ma200_d": -24.24,
-        "ma200_w": null
-      },
-      "chart": "charts/3026_TW_daily_20261208.html",
-      "chart_daily": "charts/3026_TW_daily_20261208.html",
-      "chart_weekly": "charts/3026_TW_weekly_20261204.html",
-      "charts": {
-        "daily": "charts/3026_TW_daily_20261208.html",
-        "weekly": "charts/3026_TW_weekly_20261204.html"
-      },
-      "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -172,92 +232,122 @@
       "market": "TWSE",
       "kind": "daily",
       "name": "貿聯-KY",
-      "date": "2026-12-08",
-      "close": 1440.0,
-      "pattern": "向下窗口",
+      "date": "2026-12-10",
+      "close": 1435.0,
+      "pattern": "看跌吞沒",
       "direction": "賣出",
-      "rsi": 41.51,
+      "rsi": 41.39,
       "ma_dist": {
-        "ma10": -14.49,
-        "ma20": -8.93,
-        "ma50": -21.27,
-        "ma200_d": -28.58,
+        "ma10": -11.96,
+        "ma20": -8.63,
+        "ma50": -19.88,
+        "ma200_d": -28.87,
         "ma200_w": null
       },
-      "chart": "charts/3665_TW_daily_20261208.html",
-      "chart_daily": "charts/3665_TW_daily_20261208.html",
+      "chart": "charts/3665_TW_daily_20261210.html",
+      "chart_daily": "charts/3665_TW_daily_20261210.html",
       "chart_weekly": "charts/3665_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/3665_TW_daily_20261208.html",
+        "daily": "charts/3665_TW_daily_20261210.html",
         "weekly": "charts/3665_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
     {
-      "code": "3037.TW",
-      "raw_code": "3037",
+      "code": "2317.TW",
+      "raw_code": "2317",
       "market": "TWSE",
       "kind": "daily",
-      "name": "欣興",
-      "date": "2026-12-08",
-      "close": 677.0,
-      "pattern": "向下窗口",
+      "name": "鴻海",
+      "date": "2026-12-10",
+      "close": 213.0,
+      "pattern": "看跌吞沒",
       "direction": "賣出",
-      "rsi": 42.71,
+      "rsi": 41.79,
       "ma_dist": {
-        "ma10": -4.98,
-        "ma20": -2.42,
-        "ma50": -27.12,
-        "ma200_d": -20.24,
+        "ma10": -3.51,
+        "ma20": -3.03,
+        "ma50": -9.31,
+        "ma200_d": -11.01,
         "ma200_w": null
       },
-      "chart": "charts/3037_TW_daily_20261208.html",
-      "chart_daily": "charts/3037_TW_daily_20261208.html",
-      "chart_weekly": "charts/3037_TW_weekly_20261204.html",
+      "chart": "charts/2317_TW_daily_20261210.html",
+      "chart_daily": "charts/2317_TW_daily_20261210.html",
+      "chart_weekly": "charts/2317_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/3037_TW_daily_20261208.html",
-        "weekly": "charts/3037_TW_weekly_20261204.html"
+        "daily": "charts/2317_TW_daily_20261210.html",
+        "weekly": "charts/2317_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
     {
-      "code": "6223.TWO",
-      "raw_code": "6223",
-      "market": "TPEx",
+      "code": "2345.TW",
+      "raw_code": "2345",
+      "market": "TWSE",
       "kind": "daily",
-      "name": "旺矽",
-      "date": "2026-12-08",
-      "close": 4225.0,
-      "pattern": "向下窗口",
+      "name": "智邦",
+      "date": "2026-12-10",
+      "close": 1685.0,
+      "pattern": "流星線",
       "direction": "賣出",
-      "rsi": 47.21,
+      "rsi": 55.03,
       "ma_dist": {
-        "ma10": -4.38,
-        "ma20": -1.96,
-        "ma50": -10.19,
-        "ma200_d": -16.72,
+        "ma10": 5.42,
+        "ma20": 11.84,
+        "ma50": 0.64,
+        "ma200_d": -15.45,
         "ma200_w": null
       },
-      "chart": "charts/6223_TWO_daily_20261208.html",
-      "chart_daily": "charts/6223_TWO_daily_20261208.html",
-      "chart_weekly": "charts/6223_TWO_weekly_20261204.html",
+      "chart": "charts/2345_TW_daily_20261210.html",
+      "chart_daily": "charts/2345_TW_daily_20261210.html",
+      "chart_weekly": "charts/2345_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/6223_TWO_daily_20261208.html",
-        "weekly": "charts/6223_TWO_weekly_20261204.html"
+        "daily": "charts/2345_TW_daily_20261210.html",
+        "weekly": "charts/2345_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     }
   ],
   "weekly": [
+    {
+      "code": "2330.TW",
+      "raw_code": "2330",
+      "market": "TWSE",
+      "kind": "weekly",
+      "name": "台積電",
+      "date": "2026-12-04",
+      "close": 2260.0,
+      "pattern": "倒錘子線",
+      "direction": "買入",
+      "rsi": 40.37,
+      "ma_dist": {
+        "ma10": 2.15,
+        "ma20": 3.46,
+        "ma50": -2.58,
+        "ma200_d": 0.07,
+        "ma200_w": null
+      },
+      "chart": "charts/2330_TW_daily_20261210.html",
+      "chart_daily": "charts/2330_TW_daily_20261210.html",
+      "chart_weekly": "charts/2330_TW_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/2330_TW_daily_20261210.html",
+        "weekly": "charts/2330_TW_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
     {
       "code": "3374.TWO",
       "raw_code": "3374",
@@ -268,53 +358,23 @@
       "close": 362.0,
       "pattern": "倒錘子線",
       "direction": "買入",
-      "rsi": 39.23,
+      "rsi": 40.84,
       "ma_dist": {
-        "ma10": 3.44,
-        "ma20": -5.07,
-        "ma50": -15.33,
-        "ma200_d": 16.48,
+        "ma10": 4.44,
+        "ma20": -1.23,
+        "ma50": -14.28,
+        "ma200_d": 15.89,
         "ma200_w": null
       },
-      "chart": "charts/3374_TWO_daily_20261208.html",
-      "chart_daily": "charts/3374_TWO_daily_20261208.html",
+      "chart": "charts/3374_TWO_daily_20261210.html",
+      "chart_daily": "charts/3374_TWO_daily_20261210.html",
       "chart_weekly": "charts/3374_TWO_weekly_20261204.html",
       "charts": {
-        "daily": "charts/3374_TWO_daily_20261208.html",
+        "daily": "charts/3374_TWO_daily_20261210.html",
         "weekly": "charts/3374_TWO_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
-        "weekly": "2026-12-04"
-      }
-    },
-    {
-      "code": "3406.TW",
-      "raw_code": "3406",
-      "market": "TWSE",
-      "kind": "weekly",
-      "name": "玉晶光",
-      "date": "2026-12-04",
-      "close": 779.0,
-      "pattern": "倒錘子線",
-      "direction": "買入",
-      "rsi": 39.95,
-      "ma_dist": {
-        "ma10": 2.3,
-        "ma20": -1.74,
-        "ma50": -16.94,
-        "ma200_d": 13.07,
-        "ma200_w": null
-      },
-      "chart": "charts/3406_TW_daily_20261208.html",
-      "chart_daily": "charts/3406_TW_daily_20261208.html",
-      "chart_weekly": "charts/3406_TW_weekly_20261204.html",
-      "charts": {
-        "daily": "charts/3406_TW_daily_20261208.html",
-        "weekly": "charts/3406_TW_weekly_20261204.html"
-      },
-      "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -328,53 +388,23 @@
       "close": 91.5,
       "pattern": "倒錘子線",
       "direction": "買入",
-      "rsi": 40.96,
+      "rsi": 41.02,
       "ma_dist": {
-        "ma10": 1.08,
-        "ma20": -0.88,
-        "ma50": -20.35,
-        "ma200_d": -17.75,
+        "ma10": 1.26,
+        "ma20": 0.78,
+        "ma50": -18.46,
+        "ma200_d": -17.93,
         "ma200_w": null
       },
-      "chart": "charts/2303_TW_daily_20261208.html",
-      "chart_daily": "charts/2303_TW_daily_20261208.html",
+      "chart": "charts/2303_TW_daily_20261210.html",
+      "chart_daily": "charts/2303_TW_daily_20261210.html",
       "chart_weekly": "charts/2303_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/2303_TW_daily_20261208.html",
+        "daily": "charts/2303_TW_daily_20261210.html",
         "weekly": "charts/2303_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
-        "weekly": "2026-12-04"
-      }
-    },
-    {
-      "code": "2330.TW",
-      "raw_code": "2330",
-      "market": "TWSE",
-      "kind": "weekly",
-      "name": "台積電",
-      "date": "2026-12-04",
-      "close": 2260.0,
-      "pattern": "倒錘子線",
-      "direction": "買入",
-      "rsi": 41.62,
-      "ma_dist": {
-        "ma10": 1.85,
-        "ma20": 2.27,
-        "ma50": -3.18,
-        "ma200_d": 0.19,
-        "ma200_w": null
-      },
-      "chart": "charts/2330_TW_daily_20261208.html",
-      "chart_daily": "charts/2330_TW_daily_20261208.html",
-      "chart_weekly": "charts/2330_TW_weekly_20261204.html",
-      "charts": {
-        "daily": "charts/2330_TW_daily_20261208.html",
-        "weekly": "charts/2330_TW_weekly_20261204.html"
-      },
-      "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -388,143 +418,23 @@
       "close": 788.0,
       "pattern": "向上窗口",
       "direction": "買入",
-      "rsi": 42.71,
+      "rsi": 42.33,
       "ma_dist": {
-        "ma10": 10.6,
-        "ma20": 13.58,
-        "ma50": -15.18,
-        "ma200_d": -7.16,
+        "ma10": 8.87,
+        "ma20": 16.22,
+        "ma50": -13.29,
+        "ma200_d": -7.5,
         "ma200_w": null
       },
-      "chart": "charts/3037_TW_daily_20261208.html",
-      "chart_daily": "charts/3037_TW_daily_20261208.html",
+      "chart": "charts/3037_TW_daily_20261210.html",
+      "chart_daily": "charts/3037_TW_daily_20261210.html",
       "chart_weekly": "charts/3037_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/3037_TW_daily_20261208.html",
+        "daily": "charts/3037_TW_daily_20261210.html",
         "weekly": "charts/3037_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
-        "weekly": "2026-12-04"
-      }
-    },
-    {
-      "code": "6488.TWO",
-      "raw_code": "6488",
-      "market": "TPEx",
-      "kind": "weekly",
-      "name": "環球晶",
-      "date": "2026-12-04",
-      "close": 578.0,
-      "pattern": "向上窗口",
-      "direction": "買入",
-      "rsi": 43.19,
-      "ma_dist": {
-        "ma10": 5.0,
-        "ma20": 5.5,
-        "ma50": -23.28,
-        "ma200_d": -26.97,
-        "ma200_w": null
-      },
-      "chart": "charts/6488_TWO_daily_20261208.html",
-      "chart_daily": "charts/6488_TWO_daily_20261208.html",
-      "chart_weekly": "charts/6488_TWO_weekly_20261204.html",
-      "charts": {
-        "daily": "charts/6488_TWO_daily_20261208.html",
-        "weekly": "charts/6488_TWO_weekly_20261204.html"
-      },
-      "chart_focus_dates": {
-        "daily": "2026-12-08",
-        "weekly": "2026-12-04"
-      }
-    },
-    {
-      "code": "3008.TW",
-      "raw_code": "3008",
-      "market": "TWSE",
-      "kind": "weekly",
-      "name": "大立光",
-      "date": "2026-12-04",
-      "close": 4425.0,
-      "pattern": "倒錘子線",
-      "direction": "買入",
-      "rsi": 43.23,
-      "ma_dist": {
-        "ma10": 0.92,
-        "ma20": 0.01,
-        "ma50": -17.91,
-        "ma200_d": 3.58,
-        "ma200_w": null
-      },
-      "chart": "charts/3008_TW_daily_20261208.html",
-      "chart_daily": "charts/3008_TW_daily_20261208.html",
-      "chart_weekly": "charts/3008_TW_weekly_20261204.html",
-      "charts": {
-        "daily": "charts/3008_TW_daily_20261208.html",
-        "weekly": "charts/3008_TW_weekly_20261204.html"
-      },
-      "chart_focus_dates": {
-        "daily": "2026-12-08",
-        "weekly": "2026-12-04"
-      }
-    },
-    {
-      "code": "2492.TW",
-      "raw_code": "2492",
-      "market": "TWSE",
-      "kind": "weekly",
-      "name": "華新科",
-      "date": "2026-12-04",
-      "close": 261.0,
-      "pattern": "向上窗口",
-      "direction": "買入",
-      "rsi": 43.56,
-      "ma_dist": {
-        "ma10": 11.85,
-        "ma20": 11.05,
-        "ma50": -15.79,
-        "ma200_d": -7.14,
-        "ma200_w": null
-      },
-      "chart": "charts/2492_TW_daily_20261208.html",
-      "chart_daily": "charts/2492_TW_daily_20261208.html",
-      "chart_weekly": "charts/2492_TW_weekly_20261204.html",
-      "charts": {
-        "daily": "charts/2492_TW_daily_20261208.html",
-        "weekly": "charts/2492_TW_weekly_20261204.html"
-      },
-      "chart_focus_dates": {
-        "daily": "2026-12-08",
-        "weekly": "2026-12-04"
-      }
-    },
-    {
-      "code": "3481.TW",
-      "raw_code": "3481",
-      "market": "TWSE",
-      "kind": "weekly",
-      "name": "群創",
-      "date": "2026-12-04",
-      "close": 35.75,
-      "pattern": "向上窗口",
-      "direction": "買入",
-      "rsi": 43.62,
-      "ma_dist": {
-        "ma10": 4.33,
-        "ma20": 2.64,
-        "ma50": -15.28,
-        "ma200_d": -15.11,
-        "ma200_w": null
-      },
-      "chart": "charts/3481_TW_daily_20261208.html",
-      "chart_daily": "charts/3481_TW_daily_20261208.html",
-      "chart_weekly": "charts/3481_TW_weekly_20261204.html",
-      "charts": {
-        "daily": "charts/3481_TW_daily_20261208.html",
-        "weekly": "charts/3481_TW_weekly_20261204.html"
-      },
-      "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -538,23 +448,53 @@
       "close": 118.0,
       "pattern": "向上窗口",
       "direction": "買入",
-      "rsi": 43.64,
+      "rsi": 42.57,
       "ma_dist": {
-        "ma10": 5.64,
-        "ma20": 6.06,
-        "ma50": -16.34,
-        "ma200_d": -17.66,
+        "ma10": 3.78,
+        "ma20": 8.3,
+        "ma50": -14.8,
+        "ma200_d": -17.68,
         "ma200_w": null
       },
-      "chart": "charts/2344_TW_daily_20261208.html",
-      "chart_daily": "charts/2344_TW_daily_20261208.html",
+      "chart": "charts/2344_TW_daily_20261210.html",
+      "chart_daily": "charts/2344_TW_daily_20261210.html",
       "chart_weekly": "charts/2344_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/2344_TW_daily_20261208.html",
+        "daily": "charts/2344_TW_daily_20261210.html",
         "weekly": "charts/2344_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
+    {
+      "code": "3008.TW",
+      "raw_code": "3008",
+      "market": "TWSE",
+      "kind": "weekly",
+      "name": "大立光",
+      "date": "2026-12-04",
+      "close": 4425.0,
+      "pattern": "倒錘子線",
+      "direction": "買入",
+      "rsi": 44.04,
+      "ma_dist": {
+        "ma10": 0.66,
+        "ma20": 2.11,
+        "ma50": -16.77,
+        "ma200_d": 3.1,
+        "ma200_w": null
+      },
+      "chart": "charts/3008_TW_daily_20261210.html",
+      "chart_daily": "charts/3008_TW_daily_20261210.html",
+      "chart_weekly": "charts/3008_TW_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/3008_TW_daily_20261210.html",
+        "weekly": "charts/3008_TW_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -568,23 +508,83 @@
       "close": 358.5,
       "pattern": "向上窗口",
       "direction": "買入",
-      "rsi": 44.12,
+      "rsi": 44.17,
       "ma_dist": {
-        "ma10": 7.09,
-        "ma20": 7.98,
-        "ma50": -12.1,
-        "ma200_d": -3.85,
+        "ma10": 5.36,
+        "ma20": 10.21,
+        "ma50": -10.48,
+        "ma200_d": -3.97,
         "ma200_w": null
       },
-      "chart": "charts/2408_TW_daily_20261208.html",
-      "chart_daily": "charts/2408_TW_daily_20261208.html",
+      "chart": "charts/2408_TW_daily_20261210.html",
+      "chart_daily": "charts/2408_TW_daily_20261210.html",
       "chart_weekly": "charts/2408_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/2408_TW_daily_20261208.html",
+        "daily": "charts/2408_TW_daily_20261210.html",
         "weekly": "charts/2408_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
+    {
+      "code": "6488.TWO",
+      "raw_code": "6488",
+      "market": "TPEx",
+      "kind": "weekly",
+      "name": "環球晶",
+      "date": "2026-12-04",
+      "close": 578.0,
+      "pattern": "向上窗口",
+      "direction": "買入",
+      "rsi": 44.58,
+      "ma_dist": {
+        "ma10": 3.42,
+        "ma20": 7.25,
+        "ma50": -21.59,
+        "ma200_d": -27.02,
+        "ma200_w": null
+      },
+      "chart": "charts/6488_TWO_daily_20261210.html",
+      "chart_daily": "charts/6488_TWO_daily_20261210.html",
+      "chart_weekly": "charts/6488_TWO_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/6488_TWO_daily_20261210.html",
+        "weekly": "charts/6488_TWO_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
+    {
+      "code": "2492.TW",
+      "raw_code": "2492",
+      "market": "TWSE",
+      "kind": "weekly",
+      "name": "華新科",
+      "date": "2026-12-04",
+      "close": 261.0,
+      "pattern": "向上窗口",
+      "direction": "買入",
+      "rsi": 45.24,
+      "ma_dist": {
+        "ma10": 8.86,
+        "ma20": 13.34,
+        "ma50": -14.97,
+        "ma200_d": -7.51,
+        "ma200_w": null
+      },
+      "chart": "charts/2492_TW_daily_20261210.html",
+      "chart_daily": "charts/2492_TW_daily_20261210.html",
+      "chart_weekly": "charts/2492_TW_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/2492_TW_daily_20261210.html",
+        "weekly": "charts/2492_TW_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -598,83 +598,23 @@
       "close": 579.0,
       "pattern": "向上窗口",
       "direction": "買入",
-      "rsi": 45.57,
+      "rsi": 45.65,
       "ma_dist": {
-        "ma10": 6.08,
-        "ma20": 6.73,
-        "ma50": -6.97,
-        "ma200_d": 4.45,
+        "ma10": 4.85,
+        "ma20": 8.12,
+        "ma50": -5.99,
+        "ma200_d": 4.08,
         "ma200_w": null
       },
-      "chart": "charts/3711_TW_daily_20261208.html",
-      "chart_daily": "charts/3711_TW_daily_20261208.html",
+      "chart": "charts/3711_TW_daily_20261210.html",
+      "chart_daily": "charts/3711_TW_daily_20261210.html",
       "chart_weekly": "charts/3711_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/3711_TW_daily_20261208.html",
+        "daily": "charts/3711_TW_daily_20261210.html",
         "weekly": "charts/3711_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
-        "weekly": "2026-12-04"
-      }
-    },
-    {
-      "code": "2454.TW",
-      "raw_code": "2454",
-      "market": "TWSE",
-      "kind": "weekly",
-      "name": "聯發科",
-      "date": "2026-12-04",
-      "close": 3850.0,
-      "pattern": "倒錘子線",
-      "direction": "買入",
-      "rsi": 47.35,
-      "ma_dist": {
-        "ma10": 0.12,
-        "ma20": 0.27,
-        "ma50": -6.52,
-        "ma200_d": 9.45,
-        "ma200_w": null
-      },
-      "chart": "charts/2454_TW_daily_20261208.html",
-      "chart_daily": "charts/2454_TW_daily_20261208.html",
-      "chart_weekly": "charts/2454_TW_weekly_20261204.html",
-      "charts": {
-        "daily": "charts/2454_TW_daily_20261208.html",
-        "weekly": "charts/2454_TW_weekly_20261204.html"
-      },
-      "chart_focus_dates": {
-        "daily": "2026-12-08",
-        "weekly": "2026-12-04"
-      }
-    },
-    {
-      "code": "5274.TWO",
-      "raw_code": "5274",
-      "market": "TPEx",
-      "kind": "weekly",
-      "name": "信驊",
-      "date": "2026-12-04",
-      "close": 12135.0,
-      "pattern": "向上窗口",
-      "direction": "買入",
-      "rsi": 47.38,
-      "ma_dist": {
-        "ma10": 13.92,
-        "ma20": 16.99,
-        "ma50": -13.41,
-        "ma200_d": -15.04,
-        "ma200_w": null
-      },
-      "chart": "charts/5274_TWO_daily_20261208.html",
-      "chart_daily": "charts/5274_TWO_daily_20261208.html",
-      "chart_weekly": "charts/5274_TWO_weekly_20261204.html",
-      "charts": {
-        "daily": "charts/5274_TWO_daily_20261208.html",
-        "weekly": "charts/5274_TWO_weekly_20261204.html"
-      },
-      "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -688,23 +628,83 @@
       "close": 4470.0,
       "pattern": "向上窗口",
       "direction": "買入",
-      "rsi": 48.15,
+      "rsi": 48.13,
       "ma_dist": {
-        "ma10": 11.79,
-        "ma20": 17.6,
-        "ma50": -1.5,
-        "ma200_d": -0.45,
+        "ma10": 9.41,
+        "ma20": 18.73,
+        "ma50": -0.58,
+        "ma200_d": -0.86,
         "ma200_w": null
       },
-      "chart": "charts/2383_TW_daily_20261208.html",
-      "chart_daily": "charts/2383_TW_daily_20261208.html",
+      "chart": "charts/2383_TW_daily_20261210.html",
+      "chart_daily": "charts/2383_TW_daily_20261210.html",
       "chart_weekly": "charts/2383_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/2383_TW_daily_20261208.html",
+        "daily": "charts/2383_TW_daily_20261210.html",
         "weekly": "charts/2383_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
+    {
+      "code": "2454.TW",
+      "raw_code": "2454",
+      "market": "TWSE",
+      "kind": "weekly",
+      "name": "聯發科",
+      "date": "2026-12-04",
+      "close": 3850.0,
+      "pattern": "倒錘子線",
+      "direction": "買入",
+      "rsi": 48.4,
+      "ma_dist": {
+        "ma10": -0.01,
+        "ma20": 0.84,
+        "ma50": -5.23,
+        "ma200_d": 8.87,
+        "ma200_w": null
+      },
+      "chart": "charts/2454_TW_daily_20261210.html",
+      "chart_daily": "charts/2454_TW_daily_20261210.html",
+      "chart_weekly": "charts/2454_TW_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/2454_TW_daily_20261210.html",
+        "weekly": "charts/2454_TW_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
+    {
+      "code": "5274.TWO",
+      "raw_code": "5274",
+      "market": "TPEx",
+      "kind": "weekly",
+      "name": "信驊",
+      "date": "2026-12-04",
+      "close": 12135.0,
+      "pattern": "向上窗口",
+      "direction": "買入",
+      "rsi": 52.02,
+      "ma_dist": {
+        "ma10": 8.64,
+        "ma20": 17.65,
+        "ma50": -11.4,
+        "ma200_d": -15.23,
+        "ma200_w": null
+      },
+      "chart": "charts/5274_TWO_daily_20261210.html",
+      "chart_daily": "charts/5274_TWO_daily_20261210.html",
+      "chart_weekly": "charts/5274_TWO_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/5274_TWO_daily_20261210.html",
+        "weekly": "charts/5274_TWO_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -718,23 +718,53 @@
       "close": 217.0,
       "pattern": "向上窗口",
       "direction": "買入",
-      "rsi": 58.25,
+      "rsi": 58.03,
       "ma_dist": {
-        "ma10": 5.85,
-        "ma20": 12.6,
-        "ma50": 3.45,
-        "ma200_d": -4.65,
+        "ma10": 0.02,
+        "ma20": 11.1,
+        "ma50": 3.53,
+        "ma200_d": -4.83,
         "ma200_w": null
       },
-      "chart": "charts/2313_TW_daily_20261208.html",
-      "chart_daily": "charts/2313_TW_daily_20261208.html",
+      "chart": "charts/2313_TW_daily_20261210.html",
+      "chart_daily": "charts/2313_TW_daily_20261210.html",
       "chart_weekly": "charts/2313_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/2313_TW_daily_20261208.html",
+        "daily": "charts/2313_TW_daily_20261210.html",
         "weekly": "charts/2313_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
+        "weekly": "2026-12-04"
+      }
+    },
+    {
+      "code": "2891.TW",
+      "raw_code": "2891",
+      "market": "TWSE",
+      "kind": "weekly",
+      "name": "中信金",
+      "date": "2026-12-04",
+      "close": 63.6,
+      "pattern": "看跌吞沒",
+      "direction": "賣出",
+      "rsi": 32.21,
+      "ma_dist": {
+        "ma10": -1.33,
+        "ma20": -6.51,
+        "ma50": -10.06,
+        "ma200_d": 0.1,
+        "ma200_w": null
+      },
+      "chart": "charts/2891_TW_daily_20261210.html",
+      "chart_daily": "charts/2891_TW_daily_20261210.html",
+      "chart_weekly": "charts/2891_TW_weekly_20261204.html",
+      "charts": {
+        "daily": "charts/2891_TW_daily_20261210.html",
+        "weekly": "charts/2891_TW_weekly_20261204.html"
+      },
+      "chart_focus_dates": {
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -748,23 +778,23 @@
       "close": 96.6,
       "pattern": "看跌吞沒",
       "direction": "賣出",
-      "rsi": 37.57,
+      "rsi": 39.37,
       "ma_dist": {
-        "ma10": -3.77,
-        "ma20": -6.86,
-        "ma50": -11.43,
-        "ma200_d": 1.93,
+        "ma10": -2.23,
+        "ma20": -5.22,
+        "ma50": -10.89,
+        "ma200_d": 1.75,
         "ma200_w": null
       },
-      "chart": "charts/2882_TW_daily_20261208.html",
-      "chart_daily": "charts/2882_TW_daily_20261208.html",
+      "chart": "charts/2882_TW_daily_20261210.html",
+      "chart_daily": "charts/2882_TW_daily_20261210.html",
       "chart_weekly": "charts/2882_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/2882_TW_daily_20261208.html",
+        "daily": "charts/2882_TW_daily_20261210.html",
         "weekly": "charts/2882_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     },
@@ -778,23 +808,23 @@
       "close": 161.0,
       "pattern": "看跌吞沒",
       "direction": "賣出",
-      "rsi": 56.59,
+      "rsi": 64.15,
       "ma_dist": {
-        "ma10": -1.53,
-        "ma20": -1.62,
-        "ma50": 2.37,
-        "ma200_d": 12.76,
+        "ma10": -1.89,
+        "ma20": -2.01,
+        "ma50": 1.76,
+        "ma200_d": 12.48,
         "ma200_w": null
       },
-      "chart": "charts/2412_TW_daily_20261208.html",
-      "chart_daily": "charts/2412_TW_daily_20261208.html",
+      "chart": "charts/2412_TW_daily_20261210.html",
+      "chart_daily": "charts/2412_TW_daily_20261210.html",
       "chart_weekly": "charts/2412_TW_weekly_20261204.html",
       "charts": {
-        "daily": "charts/2412_TW_daily_20261208.html",
+        "daily": "charts/2412_TW_daily_20261210.html",
         "weekly": "charts/2412_TW_weekly_20261204.html"
       },
       "chart_focus_dates": {
-        "daily": "2026-12-08",
+        "daily": "2026-12-10",
         "weekly": "2026-12-04"
       }
     }
